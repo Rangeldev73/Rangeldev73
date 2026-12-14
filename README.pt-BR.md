@@ -2,7 +2,7 @@
 <p align="center"><b>Desenvolvedor Backend · Java & Spring Boot · Sistemas Distribuídos</b></p>
 <p align="center">
   <a href="https://www.linkedin.com/in/joaquim-rangel-b03877429/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:joaquimrangel.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="mailto:joaquimrangel.dev@gmail.com"><img src="https://img.shields.io/badge/joaquimrangel.dev@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="joaquimrangel.dev@gmail.com"></a>
 </p>
 <p align="center"><a href="./README.md">🇺🇸 English</a> · 🇧🇷 Português</p>
 
